@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>DAN Dyno Access Network</title>
+<meta name="claude:search" content="Laman web DAN (Dyno Access Network), rangkaian pemasaran komuniti setempat di Malaysia. Pemilik bisnes boleh lihat cara kempen berjalan, kira jumlah posting, banding pakej dan sediakan brief kempen untuk dihantar melalui WhatsApp. Reka bentuk hitam dan emas dengan kepala dinosaur daripada 1,000 titik. Landing page, website bisnes.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DAN menghubungkan bisnes anda dengan rangkaian manusia sebenar yang menerbitkan promosi berbayar di Facebook, Threads, Instagram dan TikTok. Pakej dari RM700 untuk 100 posting.">
+<meta name="theme-color" content="#0c0a07">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ms_MY">
+<meta property="og:title" content="Membina Jenama Anda. Meringankan Beban Mereka.">
+<meta property="og:description" content="Pemasaran komuniti setempat, merentas platform. Dari RM700 untuk 100 posting.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/ikon-64.png">
+<link rel="apple-touch-icon" href="assets/ikon-180.png">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DAN","alternateName":"Dyno Access Network","slogan":"Membina Jenama Anda. Meringankan Beban Mereka.","description":"Rangkaian pemasaran komuniti setempat yang digerakkan oleh manusia sebenar.","areaServed":["Kota Bharu","Lembah Klang"],"makesOffer":[{"@type":"Offer","name":"Single, 100 posting pada satu platform","price":"700","priceCurrency":"MYR"},{"@type":"Offer","name":"Duo, 200 posting pada dua platform","price":"1300","priceCurrency":"MYR"},{"@type":"Offer","name":"Triple, 300 posting pada tiga platform","price":"1950","priceCurrency":"MYR"}]}</script>
+</head>
+<body>
+<a class="langkau" href="#utama">Terus ke kandungan</a>
+
+<header class="nav">
+  <a class="jenama" href="#atas" aria-label="DAN, ke atas"><img src="assets/ikon-180.png" width="44" height="44" alt=""><span><b>DAN</b>Dyno Access Network</span></a>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="#cara">Cara kempen</a>
+    <a href="#pakej">Pakej</a>
+    <a href="#daners">Untuk DANers</a>
+    <a href="#soalan">Soalan lazim</a>
+  </nav>
+  <a class="btn kecil" href="#rancang">Rancang kempen</a>
+  <button id="buka-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="utama">
+
+<section class="hero" id="atas">
+  <canvas id="titik" aria-hidden="true"></canvas>
+  <div class="isi">
+    <div class="kata">
+      <h1>Membina Jenama Anda. Meringankan Beban Mereka.</h1>
+      <p class="besar">Bayangkan jenama anda disebut oleh 1,000 orang dalam masa yang sama. Bukan oleh satu akaun bisnes, tetapi melalui rangkaian individu sebenar.</p>
+      <div class="aksi"><a class="btn" href="#rancang">Rancang kempen pertama</a><a class="btn garis" href="#cara">Lihat cara kempen berjalan</a></div>
+    </div>
+    <div class="sasaran" id="sasaran" role="img" aria-label="Kepala dinosaur DAN yang dibentuk daripada 1,000 titik emas"><noscript><img src="assets/kepala-emas.webp" alt=""></noscript></div>
+  </div>
+  <p class="nota kaki">Setiap titik mewakili seorang individu, 1,000 semuanya. Sasaran ilustratif, tertakluk kepada kapasiti kempen.</p>
+</section>
+
+<section class="band jejak" id="jejak">
+  <div class="dua">
+    <div>
+      <h2>Apabila iklan berhenti, apa yang tinggal?</h2>
+      <p>Iklan berbayar berkesan untuk capaian segera, tetapi pengedarannya berhenti apabila kempen dihentikan. Posting komuniti berpotensi terus ditemui selepas kempen tamat. DAN melengkapi iklan berbayar anda, bukan menggantikannya.</p>
+    </div>
+    <form class="kira" id="kira">
+      <fieldset><legend>Posting baharu setiap bulan</legend>
+        <div class="pilih">
+          <label><input type="radio" name="kadar" id="k100" value="100" checked><span>100</span></label>
+          <label><input type="radio" name="kadar" id="k200" value="200"><span>200</span></label>
+          <label><input type="radio" name="kadar" id="k300" value="300"><span>300</span></label>
+        </div>
+      </fieldset>
+      <label for="bulan">Tempoh kempen berterusan: <b id="tempoh">1 tahun</b></label>
+      <input type="range" id="bulan" min="1" max="60" value="12">
+    </form>
+  </div>
+  <div class="hasil">
+    <p class="angka"><output id="jumlah" for="bulan k100 k200 k300">1,200</output><span>posting terkumpul</span></p>
+    <canvas id="medan" role="img" aria-label="Medan titik, setiap titik mewakili 10 posting"></canvas>
+  </div>
+  <p class="nota">Satu titik bersamaan 10 posting. Ini simulasi. Posting tertakluk kepada privasi, pemadaman dan polisi platform, dan jumlah posting tidak semestinya sama dengan jumlah individu unik.</p>
+</section>
+
+<section class="band jalan">
+  <h2>Daripada kenal kepada membeli</h2>
+  <p class="intro">Lebih ramai orang bercakap, lebih ramai yang ingin tahu. Beginilah pelanggan sebuah restoran setempat boleh sampai ke pintu kedai.</p>
+  <ol>
+    <li><b>Nampak</b><span>Posting muncul daripada orang yang mereka kenal.</span></li>
+    <li><b>Kenal</b><span>Nama kedai mula biasa di mata.</span></li>
+    <li><b>Ingat</b><span>Pendedahan berulang membantu nama itu melekat.</span></li>
+    <li><b>Cari</b><span>Mereka taip nama kedai di media sosial.</span></li>
+    <li><b>Kunjungi</b><span>Mereka datang, atau terus membeli.</span></li>
+  </ol>
+  <p class="nota">Perjalanan ilustratif. Jualan dan engagement tidak dijamin.</p>
+</section>
+
+<section class="band cerah" id="platform">
+  <h2>Satu kempen, pelbagai komuniti</h2>
+  <p class="intro">Mesej anda sama. Ayatnya berbeza, kerana setiap platform dan setiap DANer ada cara bercakap sendiri.</p>
+  <div class="pos">
+    <article class="fb"><h3>Facebook</h3>
+      <div class="kad"><p class="siapa"><i></i>DANer di Kota Bharu</p><p>Siapa lalu simpang tiga depan masjid, Kedai Anda dah buka cawangan baru di situ. Parking senang. #iklan</p><div class="gmb"><b>Kedai Anda</b>Cawangan baru</div></div>
+      <p>Teks dan gambar untuk komuniti, keluarga dan rangkaian setempat.</p></article>
+    <article class="th"><h3>Threads</h3>
+      <div class="kad"><p class="siapa"><i></i>DANer di Kajang</p><p class="lebar">Kedai Anda buka sampai 1 pagi.</p><p class="lebar">Untuk geng yang selalu lapar lepas kerja. #iklan</p></div>
+      <p>Perbualan dan teks ringkas untuk penemuan jenama.</p></article>
+    <article class="ig"><h3>Instagram</h3>
+      <div class="kad"><div class="gmb">Menu baru di Kedai Anda minggu ini</div><p class="siapa"><i></i>DANer di Shah Alam</p><p>Lokasi dalam pautan. #iklan</p></div>
+      <p>Visual berasaskan teks, peluang menjangkau audiens muda.</p></article>
+    <article class="tt"><h3>TikTok</h3>
+      <div class="kad"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M20 12v36l30-18z"/></svg><p>Tengok menu Kedai Anda dalam 20 saat. #iklan</p></div>
+      <p>Video pendek untuk penemuan produk. Sebut harga berasingan.</p></article>
+  </div>
+  <p class="nota">Contoh posting rekaan untuk menunjukkan format.</p>
+</section>
+
+<section class="band" id="cara">
+  <h2>Bagaimana kempen berjalan</h2>
+  <div class="langkah">
+    <article><div class="fon"><img src="assets/skrin-kempen.webp" width="780" height="1560" loading="lazy" alt="Skrin aplikasi DAN: taklimat kempen KaunterFix dengan kata wajib, arahan dan peraturan"></div>
+      <div><h3>Brief</h3><p>Anda pilih kawasan, platform, produk dan mesej kempen. Kata yang wajib ada dan larangan ditulis jelas dalam taklimat.</p></div></article>
+    <article><div class="fon"><img src="assets/skrin-tugasan.webp" width="780" height="1560" loading="lazy" alt="Skrin aplikasi DAN: tugasan Instagram dengan draf lulus dan langkah publish"></div>
+      <div><h3>Publish</h3><p>DANers memilih tugasan dan menerbitkan di akaun mereka sendiri. Konten dipelbagaikan dan promosi didedahkan dengan #iklan.</p></div></article>
+    <article class="lapor"><div><h3>Verify</h3><p>Link dan screenshot setiap posting disemak. Anda terima laporan jumlah posting, individu unik, kawasan dan pautan setiap posting.</p></div>
+      <div class="kertas"><img src="assets/skrin-laporan.webp" width="756" height="682" loading="lazy" alt="Contoh laporan kempen: 100 posting ditempah, 2 disahkan, senarai kawasan dan pautan posting"></div></article>
+  </div>
+  <p class="nota">Paparan daripada aplikasi DAN menggunakan data demo.</p>
+</section>
+
+<section class="band pakej" id="pakej">
+  <h2>Pilih skala kempen anda</h2>
+  <p class="intro">Untuk Facebook, Threads dan Instagram. Anda pilih platformnya.</p>
+  <div class="tiga">
+    <article><h3>Single</h3><p class="harga">RM700</p><p><b>100 posting</b> pada satu platform</p><p>RM7.00 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="1">Pilih Single</a></article>
+    <article><h3>Duo</h3><p class="harga">RM1,300</p><p><b>200 posting</b> pada dua platform</p><p>RM6.50 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="2">Pilih Duo</a></article>
+    <article><h3>Triple</h3><p class="harga">RM1,950</p><p><b>300 posting</b> pada tiga platform</p><p>RM6.50 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="3">Pilih Triple</a></article>
+  </div>
+  <p class="nota">Cadangan pakej pelancaran. Harga Duo dan Triple tertakluk kepada pengesahan. Video TikTok melalui sebut harga berasingan.</p>
+</section>
+
+<section class="band emas" id="daners">
+  <div class="dua">
+    <div>
+      <h2>Bajet pemasaran yang turut membuka peluang pendapatan</h2>
+      <p class="besar">Daripada setiap kempen RM700, RM500 dibayar kepada DANers, iaitu orang biasa yang menerbitkan posting anda.</p>
+    </div>
+    <div class="agih" role="img" aria-label="RM500 kepada DANers, RM200 untuk pengurusan kempen">
+      <div><b>RM500</b><span>Bayaran kepada DANers<br>100 posting × RM5</span></div>
+      <div><b>RM200</b><span>Pengurusan kempen, sebelum kos operasi</span></div>
+    </div>
+  </div>
+  <div class="sertai">
+    <h3>Mahu jadi DANer?</h3>
+    <p>Pilih kempen yang sesuai, tulis dengan ayat sendiri, terbitkan di akaun sebenar anda, kemudian hantar link dan screenshot untuk disahkan.</p>
+    <a class="btn hitam" data-wa="Salam DAN, saya berminat untuk menjadi DANer. Boleh terangkan cara daftar?" href="#rancang">Tanya cara daftar</a>
+  </div>
+  <p class="nota">Pendapatan bergantung pada tugasan yang tersedia dan diluluskan. Ini bukan jaminan pendapatan.</p>
+</section>
+
+<section class="band kisah">
+  <img src="assets/kepala-emas.webp" width="695" height="640" loading="lazy" alt="">
+  <div>
+    <h2>Bermula daripada pengalaman LIMAPOS</h2>
+    <p class="besar">Pengasas DAN membina jenama LIMAPOS selama sembilan tahun sebelum beralih kepada DynoPOS.</p>
+    <p>Menurut pengalaman pengasas, posting lama LIMAPOS masih muncul dalam carian, dan nama itu masih digunakan oleh pihak lain. Pengajarannya: konten dan reputasi boleh mempunyai nilai selepas kempen berakhir. Itulah yang DAN cuba bina untuk bisnes setempat.</p>
+  </div>
+</section>
+
+<section class="band rancang" id="rancang">
+  <div class="dua">
+    <form id="brief">
+      <h2>Rancang kempen pertama anda</h2>
+      <p>Isi ringkas di sini. Mesej untuk pasukan DAN disediakan secara automatik.</p>
+      <label for="bisnes">Nama bisnes<input id="bisnes" autocomplete="organization" placeholder="Contoh: Kedai Makan Warisan"></label>
+      <label for="produk">Produk atau mesej utama<textarea id="produk" rows="2" placeholder="Contoh: cawangan baru dan menu makan malam"></textarea></label>
+      <fieldset><legend>Kawasan</legend><div class="pilih">
+        <label><input type="radio" name="kawasan" id="kw1" value="Kota Bharu dan sekitar" checked><span>Kota Bharu dan sekitar</span></label>
+        <label><input type="radio" name="kawasan" id="kw2" value="Lembah Klang"><span>Lembah Klang</span></label>
+        <label><input type="radio" name="kawasan" id="kw3" value="Kawasan lain (mohon semakan)"><span>Kawasan lain</span></label></div></fieldset>
+      <fieldset><legend>Platform</legend><div class="pilih">
+        <label><input type="checkbox" name="platform" id="pf1" value="Facebook" checked><span>Facebook</span></label>
+        <label><input type="checkbox" name="platform" id="pf2" value="Instagram"><span>Instagram</span></label>
+        <label><input type="checkbox" name="platform" id="pf3" value="Threads"><span>Threads</span></label>
+        <label><input type="checkbox" name="platform" id="pf4" value="TikTok"><span>TikTok</span></label></div></fieldset>
+    </form>
+    <div class="mesej">
+      <p class="ringkas" id="ringkas" aria-live="polite"></p>
+      <pre id="teks"></pre>
+      <a class="btn" id="hantar" href="#rancang" target="_blank" rel="noopener">Hantar melalui WhatsApp</a>
+      <button class="btn garis" id="salin" type="button">Salin mesej</button>
+      <p class="nota">Laman ini tidak menyimpan maklumat anda. Ia hanya dihantar apabila anda menekan butang hantar dalam WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band soalan" id="soalan">
+  <h2>Soalan lazim</h2>
+  <div>
+    <details open><summary>Adakah DAN menjamin jualan atau trending?</summary><p>Tidak. DAN tidak menjamin capaian, like, jualan atau trending. Yang anda beli ialah jumlah posting yang diterbitkan oleh individu sebenar, disemak dan dilaporkan.</p></details>
+    <details><summary>Adakah akaun DANers akaun sebenar?</summary><p>Ya. Peraturan DAN mewajibkan DANers menggunakan akaun sebenar mereka sendiri. Testimoni palsu dan dakwaan yang tidak benar dilarang.</p></details>
+    <details><summary>Kenapa setiap posting ada #iklan?</summary><p>Kerana ia promosi berbayar dan pembaca berhak tahu. Pendedahan yang jelas melindungi jenama anda dan DANer yang menerbitkannya.</p></details>
+    <details><summary>Kawasan mana yang dibuka sekarang?</summary><p>Kawasan pilot ialah Kota Bharu dan sekitar, serta Lembah Klang. Untuk kawasan lain, nyatakan dalam brief supaya pasukan boleh semak kapasiti.</p></details>
+    <details><summary>Adakah posting kekal selama-lamanya?</summary><p>Tidak semestinya. Sesetengah posting mungkin dipadam atau disembunyikan oleh pemiliknya selepas disahkan, dan semuanya tertakluk kepada polisi platform.</p></details>
+    <details><summary>Perlukah saya berhenti buat iklan berbayar?</summary><p>Tidak. Iklan berbayar bagus untuk capaian segera. DAN menambah kehadiran melalui komuniti, jadi kedua-duanya boleh berjalan serentak.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <img src="assets/logo-dan.webp" width="200" height="200" loading="lazy" alt="Logo DAN Dyno Access Network">
+  <div><p class="besar">Trending Your Business. Funding Your Society.</p>
+  <p>DAN, Dyno Access Network. Kawasan pilot: Kota Bharu dan sekitar, Lembah Klang.</p>
+  <p class="pautan"><a href="#cara">Cara kempen</a><a href="#pakej">Pakej</a><a href="#daners">Untuk DANers</a><a href="#soalan">Soalan lazim</a><a data-wa="Salam DAN, saya ada pertanyaan." href="#rancang">WhatsApp</a></p></div>
+</footer>
+
+<script src="assets/titik.js"></script>
+<script src="skrip.js"></script>
+</body>
+</html>
