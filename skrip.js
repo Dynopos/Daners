@@ -66,7 +66,7 @@ const WHATSAPP = '60182889932';
     const tempoh = [th && `${th} tahun`, bl && `${bl} bulan`].filter(Boolean).join(' ');
     $('tempoh').textContent = tempoh; $('bulan').setAttribute('aria-valuetext', tempoh);
     $('jumlah').textContent = n.toLocaleString('en-MY');
-    const [g, w, h] = kanvas(m), jum = 1800, lajur = Math.ceil(Math.sqrt(jum * w / h)), baris = Math.ceil(jum / lajur), q = Math.min(w / lajur, h / baris);
+    const [g, w, h] = kanvas(m), jum = 3000, lajur = Math.ceil(Math.sqrt(jum * w / h)), baris = Math.ceil(jum / lajur), q = Math.min(w / lajur, h / baris);
     for (let i = 0; i < jum; i++) {
       // isi lajur demi lajur, dari kiri ke kanan
       const a = Math.floor(i / baris), b = i % baris, isi = i < n / 10;
@@ -78,7 +78,9 @@ const WHATSAPP = '60182889932';
   const roMedan = new ResizeObserver(kira); roMedan.observe(m);
 
   // Perancang kempen
-  const PAKEJ = [null, ['Single', 100, 700], ['Duo', 200, 1300], ['Triple', 300, 1950]], rm = n => n.toLocaleString('en-MY');
+  // Harga bagi satu platform, ikut saiz kempen
+  const HARGA = { 100: 700, 300: 2000, 500: 3300 }, HARGA_TIKTOK = { 100: 1000, 300: 3000, 500: 5000 };
+  const rm = n => `RM${n.toLocaleString('en-MY')}`;
   const platform = [...document.querySelectorAll('[name=platform]')];
   const BANDAR = { kw1: 'zon-kb', kw2: 'zon-lk' }, zon = () => document.querySelector('[name=kawasan]:checked');
   const isiBandar = () => {
@@ -87,17 +89,25 @@ const WHATSAPP = '60182889932';
     document.querySelector('.bandar').hidden = !senarai.length;
   };
   const brief = () => {
-    const pilih = platform.filter(p => p.checked).map(p => p.value), tiktok = pilih.includes('TikTok');
-    const utama = pilih.filter(p => p !== 'TikTok'), pk = PAKEJ[utama.length];
-    const pakej = [pk && `${pk[0]}, ${pk[1]} posting, RM${rm(pk[2])}`, tiktok && 'TikTok (mohon sebut harga)'].filter(Boolean).join(' + ');
-    $('ringkas').textContent = pakej || 'Pilih sekurang-kurangnya satu platform.';
+    const pilih = platform.filter(p => p.checked).map(p => p.value), saiz = document.querySelector('[name=saiz]:checked').value;
+    const baris = pilih.map(p => p === 'TikTok' ? [p, 'video', HARGA_TIKTOK[saiz]] : [p, 'posting', HARGA[saiz]]);
+    const jumlah = rm(baris.reduce((a, b) => a + b[2], 0));
+    $('ringkas').textContent = pilih.length ? `${jumlah} untuk ${baris.map(([p, u]) => `${saiz} ${u} ${p}`).join(' + ')}` : 'Pilih sekurang-kurangnya satu platform.';
     const teks = ['Salam DAN, saya mahu rancang kempen.', '',
       `Bisnes: ${$('bisnes').value.trim() || '-'}`, `Produk/mesej: ${$('produk').value.trim() || '-'}`,
-      `Kawasan: ${$('bandar').value ? `${$('bandar').value}, ` : ''}${zon().value}`, `Platform: ${pilih.join(', ') || '-'}`, `Pakej: ${pakej || '-'}`].join('\n');
+      `Kawasan: ${$('bandar').value ? `${$('bandar').value}, ` : ''}${zon().value}`, '',
+      ...(pilih.length ? [...baris.map(([p, u, h]) => `${p}: ${saiz} ${u}, ${rm(h)}`), `Jumlah: ${jumlah}`] : ['Platform: -'])].join('\n');
     $('teks').textContent = teks; $('hantar').href = wa(teks);
   };
   $('brief').addEventListener('input', e => { if (e.target.name === 'kawasan') isiBandar(); brief(); }); $('brief').onsubmit = e => e.preventDefault();
-  document.querySelectorAll('[data-pakej]').forEach(a => a.onclick = () => { platform.forEach((p, i) => { p.checked = i < a.dataset.pakej; }); brief(); });
+  document.querySelectorAll('[data-pakej]').forEach(a => a.onclick = () => { 
+    $(`sz${a.dataset.pakej}`).checked = true;
+    const tt = 'tiktok' in a.dataset;
+    // kekalkan pilihan platform sedia ada jika sepadan dengan jenis pakej
+    const sepadan = platform.filter(p => p.checked && (p.value === 'TikTok') === tt);
+    platform.forEach(p => { p.checked = sepadan.length ? sepadan.includes(p) : p.value === (tt ? 'TikTok' : 'Facebook'); });
+    brief();
+  });
   document.querySelectorAll('[data-zon]').forEach(a => a.onclick = () => { $(a.dataset.zon).checked = true; isiBandar(); brief(); });
   $('salin').onclick = async () => {
     let ok = true;

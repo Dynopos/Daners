@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="assets/ikon-180.png">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="gaya.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DAN","alternateName":"Dyno Access Network","slogan":"Membina Jenama Anda. Meringankan Beban Mereka.","description":"Rangkaian pemasaran komuniti setempat yang digerakkan oleh manusia sebenar.","areaServed":["Kota Bharu","Lembah Klang"],"makesOffer":[{"@type":"Offer","name":"Single, 100 posting pada satu platform","price":"700","priceCurrency":"MYR"},{"@type":"Offer","name":"Duo, 200 posting pada dua platform","price":"1300","priceCurrency":"MYR"},{"@type":"Offer","name":"Triple, 300 posting pada tiga platform","price":"1950","priceCurrency":"MYR"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DAN","alternateName":"Dyno Access Network","slogan":"Membina Jenama Anda. Meringankan Beban Mereka.","description":"Rangkaian pemasaran komuniti setempat yang digerakkan oleh manusia sebenar.","areaServed":["Kota Bharu","Lembah Klang"],"makesOffer":[{"@type":"Offer","name":"100 posting pada satu platform (Facebook, Threads atau Instagram)","price":"700","priceCurrency":"MYR"},{"@type":"Offer","name":"300 posting pada satu platform (Facebook, Threads atau Instagram)","price":"2000","priceCurrency":"MYR"},{"@type":"Offer","name":"500 posting pada satu platform (Facebook, Threads atau Instagram)","price":"3300","priceCurrency":"MYR"},{"@type":"Offer","name":"100 video TikTok","price":"1000","priceCurrency":"MYR"},{"@type":"Offer","name":"300 video TikTok","price":"3000","priceCurrency":"MYR"},{"@type":"Offer","name":"500 video TikTok","price":"5000","priceCurrency":"MYR"}]}</script>
 </head>
 <body>
 <a class="langkau" href="#utama">Terus ke kandungan</a>
@@ -62,8 +62,8 @@
       <fieldset><legend>Posting baharu setiap bulan</legend>
         <div class="pilih">
           <label><input type="radio" name="kadar" id="k100" value="100" checked><span>100</span></label>
-          <label><input type="radio" name="kadar" id="k200" value="200"><span>200</span></label>
           <label><input type="radio" name="kadar" id="k300" value="300"><span>300</span></label>
+          <label><input type="radio" name="kadar" id="k500" value="500"><span>500</span></label>
         </div>
       </fieldset>
       <label for="bulan">Tempoh kempen berterusan: <b id="tempoh">1 tahun</b></label>
@@ -71,7 +71,7 @@
     </form>
   </div>
   <div class="hasil">
-    <p class="angka"><output id="jumlah" for="bulan k100 k200 k300">1,200</output><span>posting terkumpul</span></p>
+    <p class="angka"><output id="jumlah" for="bulan k100 k300 k500">1,200</output><span>posting terkumpul</span></p>
     <canvas id="medan" role="img" aria-label="Medan titik, setiap titik mewakili 10 posting"></canvas>
   </div>
   <p class="nota">Satu titik bersamaan 10 posting. Ini simulasi. Posting tertakluk kepada privasi, pemadaman dan polisi platform, dan jumlah posting tidak semestinya sama dengan jumlah individu unik.</p>
@@ -105,7 +105,7 @@
       <p>Visual berasaskan teks, peluang menjangkau audiens muda.</p></article>
     <article class="tt"><h3>TikTok</h3>
       <div class="kad"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M20 12v36l30-18z"/></svg><p>Tengok menu Kedai Anda dalam 20 saat. #Daners #promosi</p></div>
-      <p>Video pendek untuk penemuan produk. Sebut harga berasingan.</p></article>
+      <p>Video pendek untuk penemuan produk melalui konten visual.</p></article>
   </div>
   <p class="nota">Contoh posting rekaan untuk menunjukkan format.</p>
 </section>
@@ -135,20 +135,28 @@
 
 <section class="band pakej" id="pakej">
   <h2>Pilih skala kempen anda</h2>
-  <p class="intro">Untuk Facebook, Threads dan Instagram. Anda pilih platformnya.</p>
-  <div class="tiga">
-    <article><h3>Single</h3><p class="harga">RM700</p><p><b>100 posting</b> pada satu platform</p><p>RM7.00 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="1">Pilih Single</a></article>
-    <article><h3>Duo</h3><p class="harga">RM1,300</p><p><b>200 posting</b> pada dua platform</p><p>RM6.50 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="2">Pilih Duo</a></article>
-    <article><h3>Triple</h3><p class="harga">RM1,950</p><p><b>300 posting</b> pada tiga platform</p><p>RM6.50 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="3">Pilih Triple</a></article>
+  <p class="intro">Bermula dengan minimum 100 posting, supaya jenama anda cukup kerap disebut untuk mencetuskan perbualan dan rasa FOMO di media sosial.</p>
+  <div class="kumpulan"><h3>Facebook, Threads atau Instagram</h3><p>Harga untuk satu platform</p></div>
+  <div class="senarai empat">
+    <article><h3>Starter 100</h3><p class="harga">RM700</p><p>RM7.00 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="100">Pilih 100 posting</a></article>
+    <article><h3>300 posting</h3><p class="harga">RM2,000</p><p>RM6.67 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="300">Pilih 300 posting</a></article>
+    <article><h3>500 posting</h3><p class="harga">RM3,300</p><p>RM6.60 setiap posting</p><a class="btn garis" href="#rancang" data-pakej="500">Pilih 500 posting</a></article>
+    <article class="nanti"><h3>1,000 posting</h3><p class="harga">RM6,500</p><p>RM6.50 setiap posting</p><p class="status">Akan datang</p></article>
   </div>
-  <p class="nota">Cadangan pakej pelancaran. Harga Duo dan Triple tertakluk kepada pengesahan. Video TikTok melalui sebut harga berasingan.</p>
+  <div class="kumpulan"><h3>TikTok</h3><p>Video pendek</p></div>
+  <div class="senarai">
+    <article><h3>100 video</h3><p class="harga">RM1,000</p><p>RM10.00 setiap video</p><a class="btn garis" href="#rancang" data-pakej="100" data-tiktok>Pilih 100 video</a></article>
+    <article><h3>300 video</h3><p class="harga">RM3,000</p><p>RM10.00 setiap video</p><a class="btn garis" href="#rancang" data-pakej="300" data-tiktok>Pilih 300 video</a></article>
+    <article><h3>500 video</h3><p class="harga">RM5,000</p><p>RM10.00 setiap video</p><a class="btn garis" href="#rancang" data-pakej="500" data-tiktok>Pilih 500 video</a></article>
+  </div>
+  <p class="nota">Harga dikira bagi setiap platform. Trending, FOMO dan jualan bergantung pada sambutan orang ramai dan tidak dijamin.</p>
 </section>
 
 <section class="band emas" id="daners">
   <div class="dua">
     <div>
       <h2>Bajet pemasaran yang turut membuka peluang pendapatan</h2>
-      <p class="besar">Daripada setiap kempen RM700, RM500 dibayar kepada DANers, iaitu orang biasa yang menerbitkan posting anda.</p>
+      <p class="besar">Daripada setiap kempen Starter RM700, RM500 dibayar kepada DANers, iaitu orang biasa yang menerbitkan posting anda.</p>
     </div>
     <div class="agih" role="img" aria-label="RM500 kepada DANers, RM200 untuk pengurusan kempen">
       <div><b>RM500</b><span>Bayaran kepada DANers<br>100 posting × RM5</span></div>
@@ -196,6 +204,10 @@
         <label><input type="checkbox" name="platform" id="pf2" value="Instagram"><span>Instagram</span></label>
         <label><input type="checkbox" name="platform" id="pf3" value="Threads"><span>Threads</span></label>
         <label><input type="checkbox" name="platform" id="pf4" value="TikTok"><span>TikTok</span></label></div></fieldset>
+      <fieldset><legend>Saiz kempen bagi setiap platform</legend><div class="pilih">
+        <label><input type="radio" name="saiz" id="sz100" value="100" checked><span>100</span></label>
+        <label><input type="radio" name="saiz" id="sz300" value="300"><span>300</span></label>
+        <label><input type="radio" name="saiz" id="sz500" value="500"><span>500</span></label></div></fieldset>
     </form>
     <div class="mesej">
       <p class="ringkas" id="ringkas" aria-live="polite"></p>
@@ -211,6 +223,7 @@
   <h2>Soalan lazim</h2>
   <div>
     <details open><summary>Adakah DAN menjamin jualan atau trending?</summary><p>Tidak. DAN tidak menjamin capaian, like, jualan atau trending. Yang anda beli ialah jumlah posting yang diterbitkan oleh individu sebenar, disemak dan dilaporkan.</p></details>
+    <details><summary>Kenapa minimum 100 posting?</summary><p>Beberapa posting sahaja mudah tenggelam. Dengan 100 posting daripada rangkaian yang berbeza, lebih banyak peluang orang setempat nampak nama anda berulang kali dan mula bertanya.</p></details>
     <details><summary>Adakah akaun DANers akaun sebenar?</summary><p>Ya. Peraturan DAN mewajibkan DANers menggunakan akaun sebenar mereka sendiri. Testimoni palsu dan dakwaan yang tidak benar dilarang.</p></details>
     <details><summary>Kenapa setiap posting ada #Daners #promosi?</summary><p>Kerana ia promosi berbayar dan pembaca berhak tahu. Pendedahan yang jelas melindungi jenama anda dan DANer yang menerbitkannya.</p></details>
     <details><summary>Kawasan mana yang dibuka sekarang?</summary><p>Kawasan pilot ialah Kota Bharu dan sekitar, serta Lembah Klang. Untuk kawasan lain, nyatakan dalam brief supaya pasukan boleh semak kapasiti.</p></details>
