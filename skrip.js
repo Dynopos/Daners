@@ -1,5 +1,5 @@
 // ─── TETAPAN: tukar nombor WhatsApp DAN di sini (format 60XXXXXXXXX) ───
-const WHATSAPP = '60148484288';
+const WHATSAPP = '60182889932';
 
 {
   const $ = id => document.getElementById(id);
