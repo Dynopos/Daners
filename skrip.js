@@ -80,6 +80,12 @@ const WHATSAPP = '60148484288';
   // Perancang kempen
   const PAKEJ = [null, ['Single', 100, 700], ['Duo', 200, 1300], ['Triple', 300, 1950]], rm = n => n.toLocaleString('en-MY');
   const platform = [...document.querySelectorAll('[name=platform]')];
+  const BANDAR = { kw1: 'zon-kb', kw2: 'zon-lk' }, zon = () => document.querySelector('[name=kawasan]:checked');
+  const isiBandar = () => {
+    const senarai = BANDAR[zon().id] ? $(BANDAR[zon().id]).textContent.split(', ') : [];
+    $('bandar').replaceChildren(new Option('Seluruh zon', ''), ...senarai.map(b => new Option(b, b)));
+    document.querySelector('.bandar').hidden = !senarai.length;
+  };
   const brief = () => {
     const pilih = platform.filter(p => p.checked).map(p => p.value), tiktok = pilih.includes('TikTok');
     const utama = pilih.filter(p => p !== 'TikTok'), pk = PAKEJ[utama.length];
@@ -87,16 +93,17 @@ const WHATSAPP = '60148484288';
     $('ringkas').textContent = pakej || 'Pilih sekurang-kurangnya satu platform.';
     const teks = ['Salam DAN, saya mahu rancang kempen.', '',
       `Bisnes: ${$('bisnes').value.trim() || '-'}`, `Produk/mesej: ${$('produk').value.trim() || '-'}`,
-      `Kawasan: ${document.querySelector('[name=kawasan]:checked').value}`, `Platform: ${pilih.join(', ') || '-'}`, `Pakej: ${pakej || '-'}`].join('\n');
+      `Kawasan: ${$('bandar').value ? `${$('bandar').value}, ` : ''}${zon().value}`, `Platform: ${pilih.join(', ') || '-'}`, `Pakej: ${pakej || '-'}`].join('\n');
     $('teks').textContent = teks; $('hantar').href = wa(teks);
   };
-  $('brief').addEventListener('input', brief); $('brief').onsubmit = e => e.preventDefault();
+  $('brief').addEventListener('input', e => { if (e.target.name === 'kawasan') isiBandar(); brief(); }); $('brief').onsubmit = e => e.preventDefault();
   document.querySelectorAll('[data-pakej]').forEach(a => a.onclick = () => { platform.forEach((p, i) => { p.checked = i < a.dataset.pakej; }); brief(); });
+  document.querySelectorAll('[data-zon]').forEach(a => a.onclick = () => { $(a.dataset.zon).checked = true; isiBandar(); brief(); });
   $('salin').onclick = async () => {
     let ok = true;
     try { await navigator.clipboard.writeText($('teks').textContent); } catch { ok = false; getSelection().selectAllChildren($('teks')); }
     $('salin').textContent = ok ? 'Mesej disalin' : 'Mesej dipilih, sila salin';
     setTimeout(() => { $('salin').textContent = 'Salin mesej'; }, 2500);
   };
-  brief();
+  isiBandar(); brief();
 }

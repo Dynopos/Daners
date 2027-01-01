@@ -9,4 +9,9 @@ Laman web pemasaran DAN. HTML, CSS dan JavaScript biasa, tanpa proses build.
 
 Untuk lihat di komputer: `python3 -m http.server`, kemudian buka http://localhost:8000.
 
-Selepas domain dipilih, tukar `og:image` dalam `index.html` kepada URL penuh supaya gambar pratonton keluar di WhatsApp dan Facebook.
+## Hos di GitHub Pages
+
+Settings > Pages > Source: Deploy from a branch > pilih branch > folder `/ (root)` > Save.
+Alamat: https://dynopos.github.io/Daners/
+
+Jika guna domain sendiri, tukar `canonical`, `og:url` dan `og:image` dalam `index.html`.
